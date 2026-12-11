@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "conversations": [
+    {
+      "id": "PG-001",
+      "label": "Night shift",
+      "messages": [{"sender": "Mira", "body": "The sample index is ready."}]
+    },
+    {
+      "id": "PG-002",
+      "label": "Field notes",
+      "messages": [{"sender": "Anton", "body": "Use the local archive for the briefing."}]
+    },
+    {
+      "id": "PG-003",
+      "label": "Handover",
+      "messages": [{"sender": "Dana", "body": "Preview when ready."}]
+    }
+  ]
+}
