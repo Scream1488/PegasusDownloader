@@ -14,7 +14,5 @@ python3 pegasus.pyc run
 py .\pegasus.pyc run
 ```
 
-Для остановки нажмите `Ctrl+C`. 
-Параметр `--still` выводит один кадр.
 
 
