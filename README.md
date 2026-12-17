@@ -13,6 +13,6 @@ python3 pegasus.pyc run
 ```powershell
 py .\pegasus.pyc run
 ```
-
+!Запуск должен производится до пути к самому файлу ...\pegasus.pyc ! 
 
 
